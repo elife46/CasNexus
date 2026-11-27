@@ -187,7 +187,7 @@ def veri_setini_temizle(
 
 
 def main() -> None:
-    varsayilan_yol = r"C:\Users\elife\OneDrive\Masaüstü\yeniden\CasNexus\41587_2020_555_MOESM3_ESM.xlsx"
+    varsayilan_yol = r"C:\CasNexus\CasNexus\41587_2020_555_MOESM3_ESM.xlsx"
     parser = argparse.ArgumentParser(description="CasNexus Veri Temizleme ve Normalizasyon")
     parser.add_argument("--input", default=varsayilan_yol, help="Girdi Excel dosya yolu")
     parser.add_argument(
