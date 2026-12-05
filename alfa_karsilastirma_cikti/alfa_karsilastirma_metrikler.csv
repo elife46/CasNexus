@@ -1,0 +1,3 @@
+Senaryo,Alfa,OnTarget_Mean,OnTarget_SD,OnTarget_CI_alt,OnTarget_CI_ust,OffTarget_Mean,OffTarget_SD,OffTarget_CI_alt,OffTarget_CI_ust,Birlesik_Mean,Birlesik_SD,Birlesik_CI_alt,Birlesik_CI_ust
+A_mevcut_50_50,0.5,0.1869,0.2193,0.0797,0.3016,0.2004,0.243,0.0867,0.3374,0.1937,0.1691,0.1054,0.281
+B_optimal_15_85,0.15,0.1533,0.175,0.069,0.2515,0.3624,0.3922,0.1708,0.5844,0.2578,0.2002,0.1578,0.3656

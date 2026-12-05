@@ -1,0 +1,11 @@
+Eksen,Yontem,N_gen,Mean,SD,Median,Bootstrap_CI_95_alt,Bootstrap_CI_95_ust,p_wilcoxon
+OnTarget,DeepHF,13.0,0.3435,0.3396,0.2157,0.176,0.5131,
+OnTarget,OffTarget,13.0,0.193,0.2849,0.0899,0.0649,0.363,
+OnTarget,CasNexus,13.0,0.1869,0.2193,0.1011,0.0797,0.3016,
+OnTarget,Wilcoxon_CasNexus_vs_DeepHF,,,,,,,1.0
+OnTarget,Wilcoxon_CasNexus_vs_OffTarget,,,,,,,0.421875
+OffTarget,DeepHF,13.0,0.1259,0.1649,0.0309,0.0472,0.2213,
+OffTarget,OffTarget,13.0,0.33,0.3577,0.1829,0.1515,0.5276,
+OffTarget,CasNexus,13.0,0.2004,0.243,0.0911,0.0867,0.3375,
+OffTarget,Wilcoxon_CasNexus_vs_DeepHF,,,,,,,0.0625
+OffTarget,Wilcoxon_CasNexus_vs_OffTarget,,,,,,,0.921875

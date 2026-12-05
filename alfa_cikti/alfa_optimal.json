@@ -1,0 +1,30 @@
+{
+  "optimum_alfa": 0.15,
+  "fit_metrik_optimumda": 0.229574,
+  "test_metrik_optimumda": 0.282062,
+  "alfa_050_fit_metrik": 0.200731,
+  "fit_genler": [
+    "AAVS1",
+    "TRBC1",
+    "LAG3",
+    "PTPN6",
+    "PTPN2",
+    "CCR5"
+  ],
+  "test_genler": [
+    "FAS",
+    "CXCR4",
+    "CBLB",
+    "CTLA4",
+    "TRAC",
+    "B2M",
+    "PDCD1"
+  ],
+  "yorum": "Optimum alfa 0.15 → off-target ağırlığı daha fazla olmalı. 50/50 ağırlık güvenliği hafife alıyor.",
+  "parametreler": {
+    "adim": 0.05,
+    "seed": 42,
+    "col_reads": "Gercek_CHANGEseq_Reads",
+    "col_yuk": "Off_Yuk_Log10"
+  }
+}

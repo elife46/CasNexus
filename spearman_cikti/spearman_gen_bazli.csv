@@ -1,0 +1,14 @@
+gen,n,rho,p,yorum
+AAVS1,14,-0.1956,0.50275,anlamsiz (p>=0.05)
+B2M,7,-0.7857,0.036238,guclu_iliskili
+CBLB,5,0.9,0.037386,guclu_iliskili
+CCR5,11,-0.3182,0.340298,anlamsiz (p>=0.05)
+CTLA4,13,-0.3242,0.279882,anlamsiz (p>=0.05)
+CXCR4,10,-0.7333,0.015801,guclu_iliskili
+FAS,5,-0.3,0.623838,anlamsiz (p>=0.05)
+LAG3,10,-0.5879,0.073878,anlamsiz (p>=0.05)
+PDCD1,16,-0.6412,0.007434,guclu_iliskili
+PTPN2,3,-0.5,0.666667,anlamsiz (p>=0.05)
+PTPN6,9,-0.1667,0.668231,anlamsiz (p>=0.05)
+TRAC,5,-1.0,0.0,guclu_iliskili
+TRBC1,1,,,yetersiz_veri
