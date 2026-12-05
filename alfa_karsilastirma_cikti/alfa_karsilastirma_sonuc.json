@@ -1,0 +1,97 @@
+{
+  "senaryolar": {
+    "A_mevcut_50_50": {
+      "alfa": 0.5
+    },
+    "B_optimal_15_85": {
+      "alfa": 0.15
+    }
+  },
+  "spearman": {
+    "A_mevcut_50_50": {
+      "alfa": 0.5,
+      "spearman_birlesik": {
+        "n": 109,
+        "rho": -0.2522,
+        "p": 0.008162
+      },
+      "spearman_guvenlik": {
+        "n": 109,
+        "rho": -0.4401,
+        "p": 2e-06
+      },
+      "bootstrap_CI_95": [
+        66.5262,
+        70.9635
+      ]
+    },
+    "B_optimal_15_85": {
+      "alfa": 0.15,
+      "spearman_birlesik": {
+        "n": 109,
+        "rho": -0.3863,
+        "p": 3.3e-05
+      },
+      "spearman_guvenlik": {
+        "n": 109,
+        "rho": -0.4401,
+        "p": 2e-06
+      },
+      "bootstrap_CI_95": [
+        73.5277,
+        80.2474
+      ]
+    }
+  },
+  "ozet_metrikler": [
+    {
+      "Senaryo": "A_mevcut_50_50",
+      "Alfa": 0.5,
+      "OnTarget_Mean": 0.1869,
+      "OnTarget_SD": 0.2193,
+      "OnTarget_CI_alt": 0.0797,
+      "OnTarget_CI_ust": 0.3016,
+      "OffTarget_Mean": 0.2004,
+      "OffTarget_SD": 0.243,
+      "OffTarget_CI_alt": 0.0867,
+      "OffTarget_CI_ust": 0.3374,
+      "Birlesik_Mean": 0.1937,
+      "Birlesik_SD": 0.1691,
+      "Birlesik_CI_alt": 0.1054,
+      "Birlesik_CI_ust": 0.281
+    },
+    {
+      "Senaryo": "B_optimal_15_85",
+      "Alfa": 0.15,
+      "OnTarget_Mean": 0.1533,
+      "OnTarget_SD": 0.175,
+      "OnTarget_CI_alt": 0.069,
+      "OnTarget_CI_ust": 0.2515,
+      "OffTarget_Mean": 0.3624,
+      "OffTarget_SD": 0.3922,
+      "OffTarget_CI_alt": 0.1708,
+      "OffTarget_CI_ust": 0.5844,
+      "Birlesik_Mean": 0.2578,
+      "Birlesik_SD": 0.2002,
+      "Birlesik_CI_alt": 0.1578,
+      "Birlesik_CI_ust": 0.3656
+    }
+  ],
+  "wilcoxon_B_vs_A": {
+    "OnTarget": {
+      "stat": 4.0,
+      "p": 0.84375,
+      "anlamli": false
+    },
+    "OffTarget": {
+      "stat": 15.0,
+      "p": 0.03125,
+      "anlamli": true
+    },
+    "Birlesik": {
+      "stat": 15.0,
+      "p": 0.03125,
+      "anlamli": true
+    }
+  }
+}

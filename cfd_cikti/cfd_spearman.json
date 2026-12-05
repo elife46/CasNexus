@@ -1,0 +1,28 @@
+{
+  "spearman_cfd_tum": {
+    "n": 109,
+    "rho": -0.3825,
+    "p": 4.1e-05
+  },
+  "spearman_cas_tum": {
+    "n": 109,
+    "rho": -0.4401,
+    "p": 2e-06
+  },
+  "spearman_cfd_ceyrek": {
+    "n": 39,
+    "rho": NaN,
+    "p": NaN
+  },
+  "spearman_cas_ceyrek": {
+    "n": 39,
+    "rho": -0.1551,
+    "p": 0.345854
+  },
+  "gen_secim_uyumu": {
+    "ayni_secim_orani": 0.6923,
+    "toplam_gen": 13,
+    "ayni_gen": 9
+  },
+  "not_bulge": "Bulge size==0: Cas-OFFinder DNA/RNA bulge'a izin verilmedi."
+}

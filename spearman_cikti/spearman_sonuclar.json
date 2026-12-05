@@ -1,0 +1,124 @@
+{
+  "tum_veri": {
+    "n": 109,
+    "rho": -0.4401,
+    "p": 2e-06,
+    "yorum": "orta_iliskili",
+    "bootstrap_CI_95": [
+      -0.5865,
+      -0.2733
+    ]
+  },
+  "en_guvenli_ceyrek": {
+    "n": 28,
+    "rho": -0.4693,
+    "p": 0.011765,
+    "yorum": "orta_iliskili",
+    "bootstrap_CI_95": [
+      -0.6575,
+      -0.1675
+    ],
+    "q75_esigi": 93.38
+  },
+  "karar": "OK: En güvenli çeyrekte anlamlı korelasyon var. Güvenlik ekseni bilgi taşıyor.",
+  "gen_bazli": [
+    {
+      "n": 14,
+      "rho": -0.1956,
+      "p": 0.50275,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "AAVS1"
+    },
+    {
+      "n": 7,
+      "rho": -0.7857,
+      "p": 0.036238,
+      "yorum": "guclu_iliskili",
+      "gen": "B2M"
+    },
+    {
+      "n": 5,
+      "rho": 0.9,
+      "p": 0.037386,
+      "yorum": "guclu_iliskili",
+      "gen": "CBLB"
+    },
+    {
+      "n": 11,
+      "rho": -0.3182,
+      "p": 0.340298,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "CCR5"
+    },
+    {
+      "n": 13,
+      "rho": -0.3242,
+      "p": 0.279882,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "CTLA4"
+    },
+    {
+      "n": 10,
+      "rho": -0.7333,
+      "p": 0.015801,
+      "yorum": "guclu_iliskili",
+      "gen": "CXCR4"
+    },
+    {
+      "n": 5,
+      "rho": -0.3,
+      "p": 0.623838,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "FAS"
+    },
+    {
+      "n": 10,
+      "rho": -0.5879,
+      "p": 0.073878,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "LAG3"
+    },
+    {
+      "n": 16,
+      "rho": -0.6412,
+      "p": 0.007434,
+      "yorum": "guclu_iliskili",
+      "gen": "PDCD1"
+    },
+    {
+      "n": 3,
+      "rho": -0.5,
+      "p": 0.666667,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "PTPN2"
+    },
+    {
+      "n": 9,
+      "rho": -0.1667,
+      "p": 0.668231,
+      "yorum": "anlamsiz (p>=0.05)",
+      "gen": "PTPN6"
+    },
+    {
+      "n": 5,
+      "rho": -1.0,
+      "p": 0.0,
+      "yorum": "guclu_iliskili",
+      "gen": "TRAC"
+    },
+    {
+      "n": 1,
+      "rho": null,
+      "p": null,
+      "yorum": "yetersiz_veri",
+      "gen": "TRBC1"
+    }
+  ],
+  "parametreler": {
+    "siralama_dosyasi": "C:\\CasNexus\\CasNexus\\CasNexus_Yeni_Siralama.csv",
+    "yuk_dosyasi": "C:\\CasNexus\\CasNexus\\cikti\\casnexus_grna_yuku.csv",
+    "skor_sutunu": "Guvenlik_Skoru_100",
+    "yuk_sutunu": "Off_Yuk_Log10",
+    "n_bootstrap": 2000
+  }
+}

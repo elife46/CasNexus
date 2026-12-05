@@ -1,0 +1,23 @@
+{
+  "kaynak_dosya": "41587_2020_555_MOESM3_ESM.xlsx",
+  "dosya_sha256": "f4a48a985b8616d4fa29798da153da65672170a434f1d4d845fd9163d0ee91fa",
+  "kaynak_makale": "Lazzarotto_2020",
+  "yayin_yili": 2020,
+  "norm_method": "library_sum",
+  "tablo3_grna_once": 110,
+  "tablo3_grna_sonra": 109,
+  "tablo3_elenen_grna": 1,
+  "tablo7_ham_satir": 151,
+  "tablo7_eksik_replikasyon": 0,
+  "tablo7_sifir_okuma": 0,
+  "tablo7_kalan_satir": 151,
+  "sabitler": {
+    "norm_method": "library_sum",
+    "kapsam": "global",
+    "donusum": "log10(1 + yuk*1e6)",
+    "min_log": 5.2390622553173625,
+    "max_log": 5.9999922866176005,
+    "olusturulan_dosya_sha256": "f4a48a985b8616d4fa29798da153da65672170a434f1d4d845fd9163d0ee91fa",
+    "n_grna": 109
+  }
+}
